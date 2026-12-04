@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PFW — Probity Framework | Probity management for projects</title>
+  <meta name="description" content="PFW helps government and private sector teams manage probity obligations — declarations, conflicts of interest, risks, issues and advice — from a single secure platform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:   { DEFAULT: '#0f2440', 800: '#0a1a30', 600: '#1a3a5c', 400: '#2a5280' },
+            indigo: { DEFAULT: '#4f46e5', 600: '#4338ca', 400: '#6366f1', 100: '#e0e7ff' },
+          },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-hero { background: linear-gradient(135deg, #0f2440 0%, #1a3a5c 60%, #2d1f6e 100%); }
+    .gradient-cta  { background: linear-gradient(135deg, #1a3a5c 0%, #2d1f6e 100%); }
+  </style>
+</head>
+<body class="font-sans text-slate-800 antialiased">
+
+  <!-- ── Nav ── -->
+  <nav class="fixed top-0 inset-x-0 z-50 bg-navy/95 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <span class="text-indigo-400 font-bold text-xl tracking-tight">PFW</span>
+        <span class="text-white/60 text-sm font-medium hidden sm:inline">Probity Framework</span>
+      </a>
+      <div class="flex items-center gap-6 text-sm font-medium">
+        <a href="#features"    class="text-white/70 hover:text-white transition hidden md:inline">Features</a>
+        <a href="#how-it-works" class="text-white/70 hover:text-white transition hidden md:inline">How it works</a>
+        <a href="#contact"     class="text-white/70 hover:text-white transition hidden md:inline">Contact</a>
+        <a href="https://app.probityframework.com" class="ml-2 px-4 py-2 rounded-lg bg-indigo text-white hover:bg-indigo-600 transition text-sm font-semibold">
+          Log in →
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="gradient-hero pt-32 pb-24 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo/20 border border-indigo-400/30 text-indigo-300 text-xs font-semibold uppercase tracking-widest mb-6">
+        Probity Management Platform
+      </div>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+        Probity management<br class="hidden sm:block" />
+        <span class="text-indigo-400">done properly.</span>
+      </h1>
+      <p class="text-lg sm:text-xl text-white/70 max-w-2xl mx-auto mb-10 leading-relaxed">
+        PFW helps government and private sector teams manage their probity obligations — declarations of interest, conflicts, issues, risks and advice — from a single secure platform.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#contact" class="px-8 py-4 rounded-xl bg-indigo text-white font-bold text-lg hover:bg-indigo-600 transition shadow-lg shadow-indigo/30">
+          Request access
+        </a>
+        <a href="#features" class="px-8 py-4 rounded-xl border border-white/20 text-white font-semibold text-lg hover:bg-white/10 transition">
+          See how it works
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Social proof strip ── -->
+  <div class="bg-navy-800 py-6 px-6 border-y border-white/10">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-center gap-x-12 gap-y-3 text-white/50 text-sm font-medium">
+      <span>✓ Designed for government procurement</span>
+      <span>✓ Role-based access control</span>
+      <span>✓ Audit-ready records</span>
+      <span>✓ Hosted in Australia</span>
+    </div>
+  </div>
+
+  <!-- ── Features ── -->
+  <section id="features" class="py-24 px-6 bg-slate-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-4">Everything your team needs</h2>
+        <p class="text-slate-500 text-lg max-w-2xl mx-auto">PFW covers the full probity lifecycle — from initial declarations through to conflict management and risk tracking.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Declaration Management -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Declaration Management</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Send declaration requests to project participants, collect responses via secure online forms, and track status through approval workflows.</p>
+        </div>
+
+        <!-- Conflict Register -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Conflict Register</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Record and manage declared conflicts of interest with full audit trail — including mitigation actions, management decisions and outcomes.</p>
+        </div>
+
+        <!-- Risk Register -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Risk Register</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Log and assess probity risks with automatic risk ratings based on impact and likelihood. Track mitigation actions through to resolution.</p>
+        </div>
+
+        <!-- Issues Register -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Issues Register</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Capture and resolve probity issues as they arise, with resolution tracking and status reporting throughout the project lifecycle.</p>
+        </div>
+
+        <!-- Advice Register -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Advice Register</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Record formal probity advice given during the project, keeping a clear record of guidance provided and the circumstances in which it was sought.</p>
+        </div>
+
+        <!-- Role-based Access -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Role-based Access</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Assign Lead Advisors, Project Managers, Advisors and Declarants — each with appropriate access. Project data stays separate between engagements.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How it works ── -->
+  <section id="how-it-works" class="py-24 px-6 gradient-cta">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Up and running in minutes</h2>
+        <p class="text-white/60 text-lg max-w-xl mx-auto">PFW is designed for probity professionals, not IT teams. No complex setup — just a simple, structured workflow.</p>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-14 h-14 rounded-full bg-indigo flex items-center justify-center mx-auto mb-5 text-white font-bold text-xl shadow-lg shadow-indigo/40">1</div>
+          <h3 class="text-white font-bold text-lg mb-2">Create your project</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Set up a project, define the scope, and configure the registers you need. Takes under five minutes.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 rounded-full bg-indigo flex items-center justify-center mx-auto mb-5 text-white font-bold text-xl shadow-lg shadow-indigo/40">2</div>
+          <h3 class="text-white font-bold text-lg mb-2">Invite your team</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Add project members and assign roles. Send declaration requests to participants — they complete forms online, no account needed.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 rounded-full bg-indigo flex items-center justify-center mx-auto mb-5 text-white font-bold text-xl shadow-lg shadow-indigo/40">3</div>
+          <h3 class="text-white font-bold text-lg mb-2">Manage and report</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Review declarations, record conflicts and risks, and maintain a complete audit-ready record for the life of the project.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section id="contact" class="py-24 px-6 bg-white">
+    <div class="max-w-2xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-4">Get in touch</h2>
+        <p class="text-slate-500 text-lg">PFW is currently available by invitation. Contact us to discuss your project requirements and pricing.</p>
+      </div>
+      <form action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST" class="space-y-5">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1.5">Name</label>
+            <input type="text" name="name" required placeholder="Your name"
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo/40 focus:border-indigo text-sm transition" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1.5">Organisation</label>
+            <input type="text" name="organisation" placeholder="Your organisation"
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo/40 focus:border-indigo text-sm transition" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1.5">Email</label>
+          <input type="email" name="email" required placeholder="you@organisation.com"
+            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo/40 focus:border-indigo text-sm transition" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1.5">Message</label>
+          <textarea name="message" rows="4" placeholder="Tell us about your project and what you need..."
+            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo/40 focus:border-indigo text-sm transition resize-none"></textarea>
+        </div>
+        <button type="submit"
+          class="w-full py-4 rounded-xl bg-indigo text-white font-bold text-base hover:bg-indigo-600 transition shadow-lg shadow-indigo/30">
+          Send message →
+        </button>
+        <p class="text-center text-slate-400 text-xs">We'll respond within one business day.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="bg-navy py-10 px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="text-indigo-400 font-bold text-lg">PFW</span>
+        <span class="text-white/40 text-sm">Probity Framework</span>
+      </div>
+      <div class="flex items-center gap-6 text-sm text-white/40">
+        <a href="https://docs.probityframework.com" class="hover:text-white/70 transition">Documentation</a>
+        <a href="https://app.probityframework.com" class="hover:text-white/70 transition">Login</a>
+        <a href="#contact" class="hover:text-white/70 transition">Contact</a>
+      </div>
+      <p class="text-white/30 text-xs">© 2026 Probity Framework. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
